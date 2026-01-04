@@ -1,0 +1,95 @@
+.input-area {
+  padding: var(--space-lg);
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: var(--space-md);
+  position: relative;
+}
+
+.input-area::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg,
+    transparent 0%,
+    var(--border-accent) 50%,
+    transparent 100%
+  );
+  opacity: 0.5;
+}
+
+.input-area input {
+  flex: 1;
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 14px;
+  font-family: var(--font-sans);
+  outline: none;
+  transition: var(--transition-fast);
+}
+
+.input-area input:hover {
+  border-color: var(--border-accent);
+}
+
+.input-area input:focus {
+  border-color: var(--burgundy);
+  box-shadow: 0 0 0 3px var(--burgundy-glow), var(--shadow-sm);
+}
+
+.input-area input::placeholder {
+  color: var(--text-light);
+}
+
+.input-area button {
+  padding: var(--space-md) var(--space-xl);
+  background: linear-gradient(135deg, var(--burgundy) 0%, var(--burgundy-light) 100%);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 12px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.input-area button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, var(--burgundy-light) 0%, var(--burgundy) 100%);
+  opacity: 0;
+  transition: var(--transition-fast);
+}
+
+.input-area button:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md), 0 0 20px var(--burgundy-glow);
+}
+
+.input-area button:hover::before {
+  opacity: 1;
+}
+
+.input-area button:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-sm);
+}
+
+.input-area button span {
+  position: relative;
+  z-index: 1;
+}

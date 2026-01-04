@@ -1,0 +1,17 @@
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-primary);
+  background-image:
+    radial-gradient(ellipse at top left, rgba(114, 47, 55, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom right, rgba(114, 47, 55, 0.05) 0%, transparent 50%);
+}
+
+.main-container {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  padding: var(--space-lg);
+  gap: var(--space-lg);
+}

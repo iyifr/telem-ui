@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Dark burgundy palette */
+  --burgundy-deep: #4A1C24;
+  --burgundy: #722F37;
+  --burgundy-light: #8B4049;
+  --burgundy-muted: #A67F84;
+  --burgundy-glow: rgba(139, 64, 73, 0.4);
+
+  /* Dark Japanese neutrals */
+  --bg-primary: #0D0B0C;
+  --bg-secondary: #161314;
+  --bg-tertiary: #1E1A1B;
+  --bg-card: #1A1617;
+  --bg-elevated: #231F20;
+
+  /* Text colors */
+  --text-primary: #F2EDE9;
+  --text-secondary: #B8B0AC;
+  --text-muted: #7A7274;
+  --text-light: #5C5658;
+
+  /* Accent colors */
+  --accent: var(--burgundy-light);
+  --accent-glow: var(--burgundy-glow);
+  --success: #7BA87B;
+  --success-muted: #4A6B4A;
+  --success-glow: rgba(123, 168, 123, 0.3);
+
+  /* Borders and shadows */
+  --border: #2A2526;
+  --border-subtle: #1F1C1D;
+  --border-accent: #3D2A2D;
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px var(--burgundy-glow);
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Typography */
+  --font-sans: "Hiragino Kaku Gothic Pro", "Yu Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "SF Mono", "JetBrains Mono", "Fira Code", monospace;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  height: 100vh;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbar - elegant dark style */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--burgundy-muted);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+/* Selection */
+::selection {
+  background: var(--burgundy);
+  color: white;
+}
